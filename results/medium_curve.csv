@@ -1,0 +1,15 @@
+lane,tier,merge,n_agents,runs,pass_rate,pass_delta_vs_1,median_wall_s,speedup_vs_1,median_tokens,token_mult_vs_1,cost_per_pass_usd,orchestration_share,errors,total_cost_usd
+deepseek-flash,P,concat,2,15,0.933,-0.067,11.05,1.38,4430,1.04,0.0087,0.316,1,0.1221
+deepseek-flash,P,concat,4,15,0.6,-0.4,15.96,0.95,7283,1.72,0.0131,0.355,3,0.1183
+deepseek-flash,P,concat,8,15,0.667,-0.333,25.79,0.59,29753,7.02,0.0334,0.137,1,0.3341
+deepseek-flash,P,llm,2,15,1.0,0.0,28.69,0.53,8735,2.06,0.014,0.492,0,0.2099
+deepseek-flash,P,llm,4,15,0.933,-0.067,24.24,0.63,14487,3.42,0.0152,0.433,1,0.2135
+deepseek-flash,P,llm,8,15,0.8,-0.2,29.71,0.51,16611,3.92,0.0258,0.376,3,0.3096
+deepseek-flash,P,none,1,15,1.0,0.0,15.23,1.0,4240,1.0,0.0063,0.0,0,0.0948
+deepseek-flash,Q,concat,2,9,1.0,0.0,30.56,0.34,13679,2.37,0.0112,0.242,0,0.1008
+deepseek-flash,Q,concat,4,9,0.778,-0.222,20.21,0.52,14457,2.5,0.018,0.233,1,0.126
+deepseek-flash,Q,concat,8,9,0.667,-0.333,37.88,0.28,48249,8.35,0.0533,0.128,0,0.3195
+deepseek-flash,Q,llm,2,9,1.0,0.0,24.79,0.42,13745,2.38,0.0112,0.412,0,0.1004
+deepseek-flash,Q,llm,4,9,1.0,0.0,30.16,0.35,32602,5.64,0.0234,0.332,0,0.2106
+deepseek-flash,Q,llm,8,9,1.0,0.0,47.32,0.22,53088,9.19,0.0365,0.276,0,0.3288
+deepseek-flash,Q,none,1,9,1.0,0.0,10.51,1.0,5778,1.0,0.0045,0.0,0,0.0401

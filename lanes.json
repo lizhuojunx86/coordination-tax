@@ -1,0 +1,27 @@
+{
+  "_note": "Checked on site 2026-12-17: model ids from GET https://api.deepseek.com/models with the multi_agent_test key; prices from api-docs.deepseek.com/quick_start/pricing (deepseek-flash = DeepSeek-V4.1-Flash-1214), peak rates used so the budget guard errs high. Thinking mode left at the provider default (on). max_out_tokens raised to 32768 on 2026-12-17 for the medium set (thinking + long code). deepseek-pro added 2026-12-17: deepseek-v4-pro = DeepSeek-V4-Pro-0813, peak rates from the same pricing page.",
+  "deepseek-flash": {
+    "kind": "api",
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-flash",
+    "key_env": "CTAX_DEEPSEEK_KEY",
+    "max_out_tokens": 32768,
+    "price": {
+      "input": 0.3,
+      "output": 1.2,
+      "cached_input": 0.006
+    }
+  },
+  "deepseek-pro": {
+    "kind": "api",
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-v4-pro",
+    "key_env": "CTAX_DEEPSEEK_KEY",
+    "max_out_tokens": 32768,
+    "price": {
+      "input": 1.32,
+      "output": 3.96,
+      "cached_input": 0.044
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "_note": "No keys in this file. key_env names an environment variable that holds the key. Prices are USD per 1M tokens and must be filled from each provider's pricing page on the day of the run; null makes ctax refuse to start.",
+  "deepseek-flash": {
+    "kind": "api",
+    "base_url": "https://api.deepseek.com/v1",
+    "model": "FILL_FROM_AGENT_DISPATCH_CONFIG",
+    "key_env": "FILL_FROM_AGENT_DISPATCH_ENV",
+    "max_out_tokens": 4096,
+    "price": {
+      "input": null,
+      "output": null,
+      "cached_input": null
+    }
+  },
+  "gpt-luna": {
+    "kind": "api",
+    "base_url": "https://api.openai.com/v1",
+    "model": "FILL_FROM_AGENT_DISPATCH_CONFIG",
+    "key_env": "FILL_FROM_AGENT_DISPATCH_ENV",
+    "max_out_tokens": 4096,
+    "price": {
+      "input": null,
+      "output": null,
+      "cached_input": null
+    }
+  },
+  "dispatch-wrapper": {
+    "kind": "command",
+    "cmd": "python3 tools/dispatch_wrapper.py --prompt {prompt_file} --system {system_file} --workdir {workdir}",
+    "max_out_tokens": 8192,
+    "price": {
+      "input": null,
+      "output": null,
+      "cached_input": null
+    }
+  }
+}
