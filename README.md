@@ -12,6 +12,8 @@ best team was 1.38x faster than one agent (Flash, two agents, parallel work past
 together), the best on Pro 1.14x; eight agents were slower than one on both models, and
 up to 27% of team runs died at the planner. Charts: `docs/`.
 
+Write-up: [The coordination tax: I measured what extra AI agents actually buy](https://dev.to/lizhuojunx86/the-coordination-tax-i-measured-what-extra-ai-agents-actually-buy-15c9) (dev.to).
+
 ## Design
 
 - **N = 1**: one call solves the task.
